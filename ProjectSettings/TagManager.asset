@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - NPC
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - NPC
+  - Water
+  - UI
+  - Enemy
+  - Player
+  - Wall
+  - back
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Back
+    uniqueID: 1671782845
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Default 2
+    uniqueID: 3650853309
+    locked: 0
+  - name: NPC
+    uniqueID: 3570097497
+    locked: 0
+  - name: Default 3
+    uniqueID: 3426507115
+    locked: 0
+  m_RenderingLayers:
+  - Default

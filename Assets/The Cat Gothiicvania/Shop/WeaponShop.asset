@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fd40e63e9c72a5419e96a991c44909f, type: 3}
+  m_Name: WeaponShop
+  m_EditorClassIdentifier: Assembly-CSharp::ShopData
+  shopName: Mae Ta Khian Shop
+  shopDescription: shop
+  items:
+  - item: {fileID: 11400000, guid: a34d0954250966f46920b5050a601081, type: 2}
+    price: 10
+    stock: -1
+    isUnlocked: 1
+  - item: {fileID: 11400000, guid: 7f2f338f60ef34c44b8efcf1dd988d1a, type: 2}
+    price: 10
+    stock: -1
+    isUnlocked: 1
+  buyTaxRate: 0
+  sellPriceRate: 50

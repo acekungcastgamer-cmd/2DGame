@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: cbf58c2f2f59ad14ca23c1bc963c2289
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1200458479589557732
+    second: 8-Tile-Sets_0
+  - first:
+      213: 1299705804273705769
+    second: 8-Tile-Sets_1
+  - first:
+      213: 2015719008236545728
+    second: 8-Tile-Sets_2
+  - first:
+      213: -6622739726211100465
+    second: 8-Tile-Sets_3
+  - first:
+      213: -744957664618188719
+    second: 8-Tile-Sets_4
+  - first:
+      213: -3478137988121509922
+    second: 8-Tile-Sets_5
+  - first:
+      213: 420478280216725080
+    second: 8-Tile-Sets_6
+  - first:
+      213: 6619760430062394186
+    second: 8-Tile-Sets_7
+  - first:
+      213: 7458441154737543918
+    second: 8-Tile-Sets_8
+  - first:
+      213: -6135455292924629256
+    second: 8-Tile-Sets_9
+  - first:
+      213: 1863613491662884653
+    second: 8-Tile-Sets_10
+  - first:
+      213: -524705573383372128
+    second: 8-Tile-Sets_11
+  - first:
+      213: 3885630355493149649
+    second: 8-Tile-Sets_12
+  - first:
+      213: -7029992605775952699
+    second: 8-Tile-Sets_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 8-Tile-Sets_0
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 3839
+        width: 1922
+        height: 1922
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a75748f5d175fe0800000000000000
+      internalID: -1200458479589557732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_1
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 3839
+        width: 1922
+        height: 1922
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9236f38fa8b790210800000000000000
+      internalID: 1299705804273705769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_2
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1919
+        width: 1282
+        height: 1282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c621fc12c549fb10800000000000000
+      internalID: 2015719008236545728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_3
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 1919
+        width: 1282
+        height: 1282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0d15bce4d4714a0800000000000000
+      internalID: -6622739726211100465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_4
+      rect:
+        serializedVersion: 2
+        x: 4799
+        y: 2789
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1507ab373f069a5f0800000000000000
+      internalID: -744957664618188719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_5
+      rect:
+        serializedVersion: 2
+        x: 5489
+        y: 2789
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfb9328deb2bbfc0800000000000000
+      internalID: -3478137988121509922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_6
+      rect:
+        serializedVersion: 2
+        x: 4799
+        y: 2599
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c510a4c6d5d500800000000000000
+      internalID: 420478280216725080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_7
+      rect:
+        serializedVersion: 2
+        x: 5489
+        y: 2599
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b5e04c90d1edb50800000000000000
+      internalID: 6619760430062394186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_8
+      rect:
+        serializedVersion: 2
+        x: 4799
+        y: 2409
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea1946b6b4b18760800000000000000
+      internalID: 7458441154737543918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_9
+      rect:
+        serializedVersion: 2
+        x: 5489
+        y: 2409
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8feefe90beb7adaa0800000000000000
+      internalID: -6135455292924629256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_10
+      rect:
+        serializedVersion: 2
+        x: 4799
+        y: 2209
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f0139c892ecd910800000000000000
+      internalID: 1863613491662884653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_11
+      rect:
+        serializedVersion: 2
+        x: 5489
+        y: 2209
+        width: 642
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a201de9f0fd7b8f0800000000000000
+      internalID: -524705573383372128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_12
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1129
+        width: 1902
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbd4aba8388ce530800000000000000
+      internalID: 3885630355493149649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Tile-Sets_13
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1129
+        width: 642
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c40a17b8f2707e90800000000000000
+      internalID: -7029992605775952699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      8-Tile-Sets_0: -1200458479589557732
+      8-Tile-Sets_1: 1299705804273705769
+      8-Tile-Sets_10: 1863613491662884653
+      8-Tile-Sets_11: -524705573383372128
+      8-Tile-Sets_12: 3885630355493149649
+      8-Tile-Sets_13: -7029992605775952699
+      8-Tile-Sets_2: 2015719008236545728
+      8-Tile-Sets_3: -6622739726211100465
+      8-Tile-Sets_4: -744957664618188719
+      8-Tile-Sets_5: -3478137988121509922
+      8-Tile-Sets_6: 420478280216725080
+      8-Tile-Sets_7: 6619760430062394186
+      8-Tile-Sets_8: 7458441154737543918
+      8-Tile-Sets_9: -6135455292924629256
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

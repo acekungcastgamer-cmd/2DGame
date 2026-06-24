@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 53805deaa0366dc42aa5a4bccabf0ab5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8638615012216769397
+    second: Banana trees_0
+  - first:
+      213: -3257459881342432583
+    second: Banana trees_1
+  - first:
+      213: -6133352825895789580
+    second: Banana trees_2
+  - first:
+      213: -5496198997534233274
+    second: Banana trees_3
+  - first:
+      213: 539070735424156984
+    second: Banana trees_4
+  - first:
+      213: 2664832183741964883
+    second: Banana trees_5
+  - first:
+      213: 6076653277389685723
+    second: Banana trees_6
+  - first:
+      213: -2756519196016452762
+    second: Banana trees_7
+  - first:
+      213: -1471262268441336873
+    second: Banana trees_8
+  - first:
+      213: -769328436657747322
+    second: Banana trees_9
+  - first:
+      213: -8663648261395184672
+    second: Banana trees_10
+  - first:
+      213: -5761606567714649879
+    second: Banana trees_11
+  - first:
+      213: 7769818098140576937
+    second: Banana trees_12
+  - first:
+      213: -9114576821571619826
+    second: Banana trees_13
+  - first:
+      213: 2753777370123939196
+    second: Banana trees_14
+  - first:
+      213: -3998701305463052579
+    second: Banana trees_15
+  - first:
+      213: 5564724282200289904
+    second: Banana trees_16
+  - first:
+      213: 7268789552749874670
+    second: Banana trees_17
+  - first:
+      213: 5309766519677424025
+    second: Banana trees_18
+  - first:
+      213: 8672629858949692539
+    second: Banana trees_19
+  - first:
+      213: 3184640291297424334
+    second: Banana trees_20
+  - first:
+      213: -1451381595165596897
+    second: Banana trees_21
+  - first:
+      213: -1363421692268918848
+    second: Banana trees_22
+  - first:
+      213: 2026280836427520987
+    second: Banana trees_23
+  - first:
+      213: 866900435910229604
+    second: Banana trees_24
+  - first:
+      213: 301359039260152680
+    second: Banana trees_25
+  - first:
+      213: 6513907543061449395
+    second: Banana trees_26
+  - first:
+      213: 1136431597087366624
+    second: Banana trees_27
+  - first:
+      213: 7168584792836993532
+    second: Banana trees_28
+  - first:
+      213: 593023318854441087
+    second: Banana trees_29
+  - first:
+      213: -1638569582660739895
+    second: Banana trees_30
+  - first:
+      213: 3992212865816351243
+    second: Banana trees_31
+  - first:
+      213: 6332380395949309874
+    second: Banana trees_32
+  - first:
+      213: -2471423587185429007
+    second: Banana trees_33
+  - first:
+      213: -6690285659523062448
+    second: Banana trees_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Banana trees_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 304
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84767d6a697d1880800000000000000
+      internalID: -8638615012216769397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 305
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba8f762f7d2bc2d0800000000000000
+      internalID: -3257459881342432583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 305
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbd75ac914f1eaa0800000000000000
+      internalID: -6133352825895789580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_3
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 305
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d2d11c12499b3b0800000000000000
+      internalID: -5496198997534233274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 305
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835f3cd4af92b7700800000000000000
+      internalID: 539070735424156984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_5
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 305
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352e7f190c26bf420800000000000000
+      internalID: 2664832183741964883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 304
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd38606d5fb945450800000000000000
+      internalID: 6076653277389685723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_7
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 305
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bd4e85560eeb9d0800000000000000
+      internalID: -2756519196016452762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_8
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 305
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d36e1e03c6059be0800000000000000
+      internalID: -1471262268441336873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_9
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 305
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a8869ecdbc255f0800000000000000
+      internalID: -769328436657747322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 280
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e30c98eec984c780800000000000000
+      internalID: -8663648261395184672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 280
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e88fcb5a59aa00b0800000000000000
+      internalID: -5761606567714649879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 234
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acf11dd460f3db60800000000000000
+      internalID: 7769818098140576937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_13
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 191
+        width: 49
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04f6300ca4828180800000000000000
+      internalID: -9114576821571619826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d2fb09de1673620800000000000000
+      internalID: 2753777370123939196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_15
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 191
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6ebf44952c188c0800000000000000
+      internalID: -3998701305463052579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 160
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072f981604fd93d40800000000000000
+      internalID: 5564724282200289904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_17
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 127
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed0ab6269defd460800000000000000
+      internalID: 7268789552749874670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_18
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 127
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99192ad648410b940800000000000000
+      internalID: 5309766519677424025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_19
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 127
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c742b38ee5b5870800000000000000
+      internalID: 8672629858949692539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_20
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 109
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3fd24d87d123c20800000000000000
+      internalID: 3184640291297424334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_21
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 127
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f136d920128abdbe0800000000000000
+      internalID: -1451381595165596897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_22
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 61
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7cf31d137241de0800000000000000
+      internalID: -1363421692268918848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_23
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 79
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb917e5fabce1c10800000000000000
+      internalID: 2026280836427520987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 79
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e7f0a7a59d70c00800000000000000
+      internalID: 866900435910229604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 47
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86354f41374ae2400800000000000000
+      internalID: 301359039260152680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_26
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 79
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba4ae3f56c066a50800000000000000
+      internalID: 6513907543061449395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_27
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 47
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed1ce7348a65cf00800000000000000
+      internalID: 1136431597087366624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_28
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 47
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1f05763edeb7360800000000000000
+      internalID: 7168584792836993532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_29
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 23
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7897d70197da3800800000000000000
+      internalID: 593023318854441087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_30
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 15
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc1fb565a1a249e0800000000000000
+      internalID: -1638569582660739895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_31
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 15
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b025ab62370376730800000000000000
+      internalID: 3992212865816351243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_32
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 15
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfb4337b6221e750800000000000000
+      internalID: 6332380395949309874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_33
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 15
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f57a44775db3bdd0800000000000000
+      internalID: -2471423587185429007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Banana trees_34
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 23
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055ec3aa3a45723a0800000000000000
+      internalID: -6690285659523062448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Banana trees_0: -8638615012216769397
+      Banana trees_1: -3257459881342432583
+      Banana trees_10: -8663648261395184672
+      Banana trees_11: -5761606567714649879
+      Banana trees_12: 7769818098140576937
+      Banana trees_13: -9114576821571619826
+      Banana trees_14: 2753777370123939196
+      Banana trees_15: -3998701305463052579
+      Banana trees_16: 5564724282200289904
+      Banana trees_17: 7268789552749874670
+      Banana trees_18: 5309766519677424025
+      Banana trees_19: 8672629858949692539
+      Banana trees_2: -6133352825895789580
+      Banana trees_20: 3184640291297424334
+      Banana trees_21: -1451381595165596897
+      Banana trees_22: -1363421692268918848
+      Banana trees_23: 2026280836427520987
+      Banana trees_24: 866900435910229604
+      Banana trees_25: 301359039260152680
+      Banana trees_26: 6513907543061449395
+      Banana trees_27: 1136431597087366624
+      Banana trees_28: 7168584792836993532
+      Banana trees_29: 593023318854441087
+      Banana trees_3: -5496198997534233274
+      Banana trees_30: -1638569582660739895
+      Banana trees_31: 3992212865816351243
+      Banana trees_32: 6332380395949309874
+      Banana trees_33: -2471423587185429007
+      Banana trees_34: -6690285659523062448
+      Banana trees_4: 539070735424156984
+      Banana trees_5: 2664832183741964883
+      Banana trees_6: 6076653277389685723
+      Banana trees_7: -2756519196016452762
+      Banana trees_8: -1471262268441336873
+      Banana trees_9: -769328436657747322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

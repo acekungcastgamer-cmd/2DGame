@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7f5908da02cece488c0a998804b0235, type: 3}
+  m_Name: SlimeDrop
+  m_EditorClassIdentifier: Assembly-CSharp::DropTable
+  description: "\u0E2D\u0E18\u0E34\u0E1A\u0E32\u0E22\u0E15\u0E32\u0E23\u0E32\u0E07\u0E14\u0E23\u0E2D\u0E1B\u0E19\u0E35\u0E49"
+  rewards:
+  - rewardType: 0
+    minGold: 5
+    maxGold: 15
+    item: {fileID: 0}
+    itemAmount: 0
+    dropChance: 100
+  - rewardType: 1
+    minGold: 0
+    maxGold: 0
+    item: {fileID: 11400000, guid: a34d0954250966f46920b5050a601081, type: 2}
+    itemAmount: 2
+    dropChance: 100
+  maxDropsPerRoll: 2
+  dropAllQualified: 0

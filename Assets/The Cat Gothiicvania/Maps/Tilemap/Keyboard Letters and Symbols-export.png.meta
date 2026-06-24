@@ -1,0 +1,2925 @@
+fileFormatVersion: 2
+guid: 8e5053cd006ae5b41a9be57b34add969
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -823358804497665435
+    second: Keyboard Letters and Symbols-export_0
+  - first:
+      213: 497383790484429915
+    second: Keyboard Letters and Symbols-export_1
+  - first:
+      213: 177212656885091343
+    second: Keyboard Letters and Symbols-export_2
+  - first:
+      213: -3065715090861503724
+    second: Keyboard Letters and Symbols-export_3
+  - first:
+      213: -8580673282920678780
+    second: Keyboard Letters and Symbols-export_4
+  - first:
+      213: 4013416345599799660
+    second: Keyboard Letters and Symbols-export_5
+  - first:
+      213: 6846391763713100177
+    second: Keyboard Letters and Symbols-export_6
+  - first:
+      213: -7488072197802697725
+    second: Keyboard Letters and Symbols-export_7
+  - first:
+      213: -2561627729866164812
+    second: Keyboard Letters and Symbols-export_8
+  - first:
+      213: 1918345183018515895
+    second: Keyboard Letters and Symbols-export_9
+  - first:
+      213: 6536961368759558955
+    second: Keyboard Letters and Symbols-export_10
+  - first:
+      213: -2207463267977879404
+    second: Keyboard Letters and Symbols-export_11
+  - first:
+      213: 3713344391603558331
+    second: Keyboard Letters and Symbols-export_12
+  - first:
+      213: -6240905126990006192
+    second: Keyboard Letters and Symbols-export_13
+  - first:
+      213: 4556075265013209606
+    second: Keyboard Letters and Symbols-export_14
+  - first:
+      213: -2193909037839263679
+    second: Keyboard Letters and Symbols-export_15
+  - first:
+      213: -5800971466036747229
+    second: Keyboard Letters and Symbols-export_16
+  - first:
+      213: 8670572424336661707
+    second: Keyboard Letters and Symbols-export_17
+  - first:
+      213: 6875161241217870470
+    second: Keyboard Letters and Symbols-export_18
+  - first:
+      213: -1426770413871370438
+    second: Keyboard Letters and Symbols-export_19
+  - first:
+      213: 921368230377970760
+    second: Keyboard Letters and Symbols-export_20
+  - first:
+      213: 65707049939028791
+    second: Keyboard Letters and Symbols-export_21
+  - first:
+      213: 7051220690863339695
+    second: Keyboard Letters and Symbols-export_22
+  - first:
+      213: -5439667564362279549
+    second: Keyboard Letters and Symbols-export_23
+  - first:
+      213: -297865650624676216
+    second: Keyboard Letters and Symbols-export_24
+  - first:
+      213: -3351633097903688990
+    second: Keyboard Letters and Symbols-export_25
+  - first:
+      213: -1439226767757123479
+    second: Keyboard Letters and Symbols-export_26
+  - first:
+      213: -8867762205195018369
+    second: Keyboard Letters and Symbols-export_27
+  - first:
+      213: -7747765960125775276
+    second: Keyboard Letters and Symbols-export_28
+  - first:
+      213: 6455767143044033874
+    second: Keyboard Letters and Symbols-export_29
+  - first:
+      213: 677195099814641922
+    second: Keyboard Letters and Symbols-export_30
+  - first:
+      213: -2779782736957638619
+    second: Keyboard Letters and Symbols-export_31
+  - first:
+      213: -4320001104502650288
+    second: Keyboard Letters and Symbols-export_32
+  - first:
+      213: -4690295498950040795
+    second: Keyboard Letters and Symbols-export_33
+  - first:
+      213: -970798541647861223
+    second: Keyboard Letters and Symbols-export_34
+  - first:
+      213: -6504824935821625458
+    second: Keyboard Letters and Symbols-export_35
+  - first:
+      213: -1237301136845548986
+    second: Keyboard Letters and Symbols-export_36
+  - first:
+      213: 6868140875032054792
+    second: Keyboard Letters and Symbols-export_37
+  - first:
+      213: 7598628546548863245
+    second: Keyboard Letters and Symbols-export_38
+  - first:
+      213: 2008208841471960837
+    second: Keyboard Letters and Symbols-export_39
+  - first:
+      213: 3643424206736207136
+    second: Keyboard Letters and Symbols-export_40
+  - first:
+      213: 1614578190330590144
+    second: Keyboard Letters and Symbols-export_41
+  - first:
+      213: 668265964270320173
+    second: Keyboard Letters and Symbols-export_42
+  - first:
+      213: 540942035970208830
+    second: Keyboard Letters and Symbols-export_43
+  - first:
+      213: 2885479547588092270
+    second: Keyboard Letters and Symbols-export_44
+  - first:
+      213: 4651720835297436965
+    second: Keyboard Letters and Symbols-export_45
+  - first:
+      213: -1591988392754782038
+    second: Keyboard Letters and Symbols-export_46
+  - first:
+      213: 7662190234585979814
+    second: Keyboard Letters and Symbols-export_47
+  - first:
+      213: 140768992952413337
+    second: Keyboard Letters and Symbols-export_48
+  - first:
+      213: 5733057110337026701
+    second: Keyboard Letters and Symbols-export_49
+  - first:
+      213: -5606782238608315465
+    second: Keyboard Letters and Symbols-export_50
+  - first:
+      213: 2699439263310136831
+    second: Keyboard Letters and Symbols-export_51
+  - first:
+      213: -8302145688382726276
+    second: Keyboard Letters and Symbols-export_52
+  - first:
+      213: -3808697114932872738
+    second: Keyboard Letters and Symbols-export_53
+  - first:
+      213: -4143929616225040449
+    second: Keyboard Letters and Symbols-export_54
+  - first:
+      213: -8475839540495209588
+    second: Keyboard Letters and Symbols-export_55
+  - first:
+      213: -4147943477229284698
+    second: Keyboard Letters and Symbols-export_56
+  - first:
+      213: -9197993920726860017
+    second: Keyboard Letters and Symbols-export_57
+  - first:
+      213: -3475604332683820589
+    second: Keyboard Letters and Symbols-export_58
+  - first:
+      213: -8210355171569808843
+    second: Keyboard Letters and Symbols-export_59
+  - first:
+      213: -39454483718513104
+    second: Keyboard Letters and Symbols-export_60
+  - first:
+      213: -746362464033824196
+    second: Keyboard Letters and Symbols-export_61
+  - first:
+      213: 8511014059269687380
+    second: Keyboard Letters and Symbols-export_62
+  - first:
+      213: -6843683823956647655
+    second: Keyboard Letters and Symbols-export_63
+  - first:
+      213: -5404136733377654712
+    second: Keyboard Letters and Symbols-export_64
+  - first:
+      213: -2632209989700123072
+    second: Keyboard Letters and Symbols-export_65
+  - first:
+      213: 4682271659541872724
+    second: Keyboard Letters and Symbols-export_66
+  - first:
+      213: 5155283185126802982
+    second: Keyboard Letters and Symbols-export_67
+  - first:
+      213: 2913354868816136205
+    second: Keyboard Letters and Symbols-export_68
+  - first:
+      213: -1382590096745042533
+    second: Keyboard Letters and Symbols-export_69
+  - first:
+      213: 1441035547943238385
+    second: Keyboard Letters and Symbols-export_70
+  - first:
+      213: 9084209794472500540
+    second: Keyboard Letters and Symbols-export_71
+  - first:
+      213: -2728571146248376093
+    second: Keyboard Letters and Symbols-export_72
+  - first:
+      213: -7619719759588377222
+    second: Keyboard Letters and Symbols-export_73
+  - first:
+      213: 8642833166651576324
+    second: Keyboard Letters and Symbols-export_74
+  - first:
+      213: 2348226423338797405
+    second: Keyboard Letters and Symbols-export_75
+  - first:
+      213: 8731130077818470620
+    second: Keyboard Letters and Symbols-export_76
+  - first:
+      213: 3010086343570955152
+    second: Keyboard Letters and Symbols-export_77
+  - first:
+      213: 6632102422974591163
+    second: Keyboard Letters and Symbols-export_78
+  - first:
+      213: 5798828404889661544
+    second: Keyboard Letters and Symbols-export_79
+  - first:
+      213: 1722648507046569857
+    second: Keyboard Letters and Symbols-export_80
+  - first:
+      213: -3848594685220239199
+    second: Keyboard Letters and Symbols-export_81
+  - first:
+      213: -5299468912313251452
+    second: Keyboard Letters and Symbols-export_82
+  - first:
+      213: -7697739301138840393
+    second: Keyboard Letters and Symbols-export_83
+  - first:
+      213: -6055230203830862680
+    second: Keyboard Letters and Symbols-export_84
+  - first:
+      213: -8104546296500062279
+    second: Keyboard Letters and Symbols-export_85
+  - first:
+      213: 1633025307657221701
+    second: Keyboard Letters and Symbols-export_86
+  - first:
+      213: -8377833516988176372
+    second: Keyboard Letters and Symbols-export_87
+  - first:
+      213: -6816779059206788380
+    second: Keyboard Letters and Symbols-export_88
+  - first:
+      213: -7733351158354341411
+    second: Keyboard Letters and Symbols-export_89
+  - first:
+      213: -2428553972858614466
+    second: Keyboard Letters and Symbols-export_90
+  - first:
+      213: 8345974205991046667
+    second: Keyboard Letters and Symbols-export_91
+  - first:
+      213: 1863969515107102801
+    second: Keyboard Letters and Symbols-export_92
+  - first:
+      213: 4540127790808400809
+    second: Keyboard Letters and Symbols-export_93
+  - first:
+      213: -4034163588539508219
+    second: Keyboard Letters and Symbols-export_94
+  - first:
+      213: 4483833723736692919
+    second: Keyboard Letters and Symbols-export_95
+  - first:
+      213: -2508344331451638175
+    second: Keyboard Letters and Symbols-export_96
+  - first:
+      213: -7108702662267207508
+    second: Keyboard Letters and Symbols-export_97
+  - first:
+      213: 3314845483037162946
+    second: Keyboard Letters and Symbols-export_98
+  - first:
+      213: -6495698284503184661
+    second: Keyboard Letters and Symbols-export_99
+  - first:
+      213: 7678998916959427199
+    second: Keyboard Letters and Symbols-export_100
+  - first:
+      213: -3477006107427197071
+    second: Keyboard Letters and Symbols-export_101
+  - first:
+      213: 3763671897316864255
+    second: Keyboard Letters and Symbols-export_102
+  - first:
+      213: 9217909691757908550
+    second: Keyboard Letters and Symbols-export_103
+  - first:
+      213: -1746350696476004004
+    second: Keyboard Letters and Symbols-export_104
+  - first:
+      213: -4104142645595479528
+    second: Keyboard Letters and Symbols-export_105
+  - first:
+      213: 6492700955045230411
+    second: Keyboard Letters and Symbols-export_106
+  - first:
+      213: -240174957265450289
+    second: Keyboard Letters and Symbols-export_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562f9379787d294f0800000000000000
+      internalID: -823358804497665435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_1
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c9cd41cef07e600800000000000000
+      internalID: 497383790484429915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cc657f8f5957200800000000000000
+      internalID: 177212656885091343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_3
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b45a22e546475d0800000000000000
+      internalID: -3065715090861503724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_4
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48af3dd8c135be880800000000000000
+      internalID: -8580673282920678780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_5
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61f83ff6e482b730800000000000000
+      internalID: 4013416345599799660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_6
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199874d0905430f50800000000000000
+      internalID: 6846391763713100177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_7
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 2099
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cdd757206051890800000000000000
+      internalID: -7488072197802697725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5798ad625437cd0800000000000000
+      internalID: -2561627729866164812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_9
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd7666b7c45f9a10800000000000000
+      internalID: 1918345183018515895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b236d570bb3f7ba50800000000000000
+      internalID: 6536961368759558955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_11
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490a4797ad38d51e0800000000000000
+      internalID: -2207463267977879404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_12
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7183ecc03788330800000000000000
+      internalID: 3713344391603558331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_13
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058b8dc4ad9d369a0800000000000000
+      internalID: -6240905126990006192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_14
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a5e0d705e6a3f30800000000000000
+      internalID: 4556075265013209606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_15
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1939
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148521a9a5bad81e0800000000000000
+      internalID: -2193909037839263679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_16
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324e3bebf2fce7fa0800000000000000
+      internalID: -5800971466036747229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_17
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc52e76eaf045870800000000000000
+      internalID: 8670572424336661707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_18
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a235409ba796f50800000000000000
+      internalID: 6875161241217870470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_19
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fe8213ed7133ce0800000000000000
+      internalID: -1426770413871370438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_20
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c520f168b59cc00800000000000000
+      internalID: 921368230377970760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_21
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bcadab63079e000800000000000000
+      internalID: 65707049939028791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_22
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa83bcffbd7fad160800000000000000
+      internalID: 7051220690863339695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_23
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1779
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385d8f9bb2b6284b0800000000000000
+      internalID: -5439667564362279549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eb9b7d4c4cddbf0800000000000000
+      internalID: -297865650624676216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_25
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e23206847b9c71d0800000000000000
+      internalID: -3351633097903688990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_26
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9606a9c41e6d60ce0800000000000000
+      internalID: -1439226767757123479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_27
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f57bef1416fe480800000000000000
+      internalID: -8867762205195018369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_28
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45207df98e76a7490800000000000000
+      internalID: -7747765960125775276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_29
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d27c1330e779950800000000000000
+      internalID: 6455767143044033874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_30
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2014618fa51e56900800000000000000
+      internalID: 677195099814641922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_31
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1619
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52870e2245a3c69d0800000000000000
+      internalID: -2779782736957638619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_32
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a03d042e54c04c0800000000000000
+      internalID: -4320001104502650288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_33
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523287d0819b8eeb0800000000000000
+      internalID: -4690295498950040795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_34
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aac90bed70782f0800000000000000
+      internalID: -970798541647861223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_35
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87bf365f283ab5a0800000000000000
+      internalID: -6504824935821625458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_36
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642522aeb2934dee0800000000000000
+      internalID: -1237301136845548986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_37
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c40a3acb9805f50800000000000000
+      internalID: 6868140875032054792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_38
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0110316760c37960800000000000000
+      internalID: 7598628546548863245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_39
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1459
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5072cb62d479edb10800000000000000
+      internalID: 2008208841471960837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_40
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d2298230b009230800000000000000
+      internalID: 3643424206736207136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_41
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c37fb84f42286610800000000000000
+      internalID: 1614578190330590144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_42
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2af0d79a58264900800000000000000
+      internalID: 668265964270320173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_43
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34b41a6aefc18700800000000000000
+      internalID: 540942035970208830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_44
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61a4a05c584b0820800000000000000
+      internalID: 2885479547588092270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_45
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525ef2e247b3e8040800000000000000
+      internalID: 4651720835297436965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_46
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa06e43ddfe18e9e0800000000000000
+      internalID: -1591988392754782038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_47
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1299
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd6fd1c61955a60800000000000000
+      internalID: 7662190234585979814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_48
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c615c37ac14f100800000000000000
+      internalID: 140768992952413337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_49
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a7aaa1119ef8f40800000000000000
+      internalID: 5733057110337026701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_50
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb28ce8245b032b0800000000000000
+      internalID: -5606782238608315465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_51
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5c75e25b5567520800000000000000
+      internalID: 2699439263310136831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_52
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f186aab7ad8cc80800000000000000
+      internalID: -8302145688382726276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_53
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1139
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9fe5f372ac42bc0800000000000000
+      internalID: -3808697114932872738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_54
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb78fa238fdcd76c0800000000000000
+      internalID: -4143929616225040449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_55
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ba29748d4cf5a80800000000000000
+      internalID: -8475839540495209588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_56
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2995b526b8f66c0800000000000000
+      internalID: -4147943477229284698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_57
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f7fdc13492a5080800000000000000
+      internalID: -9197993920726860017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_58
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d18292264c24cfc0800000000000000
+      internalID: -3475604332683820589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_59
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a4ac6c875fe0e80800000000000000
+      internalID: -8210355171569808843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_60
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e59292b54d37ff0800000000000000
+      internalID: -39454483718513104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_61
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 979
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3224991b4364a5f0800000000000000
+      internalID: -746362464033824196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_62
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458002191323d1670800000000000000
+      internalID: 8511014059269687380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_63
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9112afd42d95601a0800000000000000
+      internalID: -6843683823956647655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_64
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8409269f546a005b0800000000000000
+      internalID: -5404136733377654712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_65
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04680bdd5f2887bd0800000000000000
+      internalID: -2632209989700123072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_66
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4504fd04445caf040800000000000000
+      internalID: 4682271659541872724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_67
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62607063ebe3b8740800000000000000
+      internalID: 5155283185126802982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_68
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08c07c41d05e6820800000000000000
+      internalID: 2913354868816136205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_69
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 819
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9de98dd1ad00dce0800000000000000
+      internalID: -1382590096745042533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_70
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fafdd722369ff310800000000000000
+      internalID: 1441035547943238385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_71
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d58a88da8911e70800000000000000
+      internalID: 9084209794472500540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_72
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e03c73cffa222ad0800000000000000
+      internalID: -2728571146248376093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_73
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7db5b9ef31514690800000000000000
+      internalID: -7619719759588377222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_74
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4005b3f29f281f770800000000000000
+      internalID: 8642833166651576324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_75
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d598b479d73969020800000000000000
+      internalID: 2348226423338797405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_76
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd04918db843b2970800000000000000
+      internalID: 8731130077818470620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_77
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 659
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b1dc3d499f5c920800000000000000
+      internalID: 3010086343570955152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_78
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0786be306f90c50800000000000000
+      internalID: 6632102422974591163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_79
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860b4e2f5b3997050800000000000000
+      internalID: 5798828404889661544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_80
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1872e5fa0b318e710800000000000000
+      internalID: 1722648507046569857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_81
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8cdf6468b079ac0800000000000000
+      internalID: -3848594685220239199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_82
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489c75f1a118476b0800000000000000
+      internalID: -5299468912313251452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_83
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b44e06d3e22c2590800000000000000
+      internalID: -7697739301138840393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_84
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acf17b263087fba0800000000000000
+      internalID: -6055230203830862680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_85
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 499
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7f763451ed68f80800000000000000
+      internalID: -8104546296500062279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_86
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546b12c7ddba9a610800000000000000
+      internalID: 1633025307657221701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_87
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08ee80ddc4fbbb80800000000000000
+      internalID: -8377833516988176372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_88
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea68afff8fe561a0800000000000000
+      internalID: -6816779059206788380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_89
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd11fe2381e9da490800000000000000
+      internalID: -7733351158354341411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_90
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d06e9570b0c4ed0800000000000000
+      internalID: -2428553972858614466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_91
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e4bac425bd2d370800000000000000
+      internalID: 8345974205991046667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_92
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150bd14f5662ed910800000000000000
+      internalID: 1863969515107102801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_93
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 339
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3830ecb26c10f30800000000000000
+      internalID: 4540127790808400809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_94
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a99431795c308c0800000000000000
+      internalID: -4034163588539508219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_95
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b81e3fe307c93e30800000000000000
+      internalID: 4483833723736692919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_96
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ed57dce12903dd0800000000000000
+      internalID: -2508344331451638175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_97
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca080b99790d85d90800000000000000
+      internalID: -7108702662267207508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_98
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdfcbd6762b00e20800000000000000
+      internalID: 3314845483037162946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_99
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beac21073d4aad5a0800000000000000
+      internalID: -6495698284503184661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_100
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ad9f374d8419a60800000000000000
+      internalID: 7678998916959427199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_101
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 179
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f20f40e513fbfc0800000000000000
+      internalID: -3477006107427197071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_102
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff031ba56af3b3430800000000000000
+      internalID: 3763671897316864255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_103
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6425cdca6089cef70800000000000000
+      internalID: 9217909691757908550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_104
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51ba4b4b47b3c7e0800000000000000
+      internalID: -1746350696476004004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_105
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812efbd22082b07c0800000000000000
+      internalID: -4104142645595479528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_106
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b477f4a6e15ba1a50800000000000000
+      internalID: 6492700955045230411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Letters and Symbols-export_107
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 19
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca8f3c162abaacf0800000000000000
+      internalID: -240174957265450289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Keyboard Letters and Symbols-export_0: -823358804497665435
+      Keyboard Letters and Symbols-export_1: 497383790484429915
+      Keyboard Letters and Symbols-export_10: 6536961368759558955
+      Keyboard Letters and Symbols-export_100: 7678998916959427199
+      Keyboard Letters and Symbols-export_101: -3477006107427197071
+      Keyboard Letters and Symbols-export_102: 3763671897316864255
+      Keyboard Letters and Symbols-export_103: 9217909691757908550
+      Keyboard Letters and Symbols-export_104: -1746350696476004004
+      Keyboard Letters and Symbols-export_105: -4104142645595479528
+      Keyboard Letters and Symbols-export_106: 6492700955045230411
+      Keyboard Letters and Symbols-export_107: -240174957265450289
+      Keyboard Letters and Symbols-export_11: -2207463267977879404
+      Keyboard Letters and Symbols-export_12: 3713344391603558331
+      Keyboard Letters and Symbols-export_13: -6240905126990006192
+      Keyboard Letters and Symbols-export_14: 4556075265013209606
+      Keyboard Letters and Symbols-export_15: -2193909037839263679
+      Keyboard Letters and Symbols-export_16: -5800971466036747229
+      Keyboard Letters and Symbols-export_17: 8670572424336661707
+      Keyboard Letters and Symbols-export_18: 6875161241217870470
+      Keyboard Letters and Symbols-export_19: -1426770413871370438
+      Keyboard Letters and Symbols-export_2: 177212656885091343
+      Keyboard Letters and Symbols-export_20: 921368230377970760
+      Keyboard Letters and Symbols-export_21: 65707049939028791
+      Keyboard Letters and Symbols-export_22: 7051220690863339695
+      Keyboard Letters and Symbols-export_23: -5439667564362279549
+      Keyboard Letters and Symbols-export_24: -297865650624676216
+      Keyboard Letters and Symbols-export_25: -3351633097903688990
+      Keyboard Letters and Symbols-export_26: -1439226767757123479
+      Keyboard Letters and Symbols-export_27: -8867762205195018369
+      Keyboard Letters and Symbols-export_28: -7747765960125775276
+      Keyboard Letters and Symbols-export_29: 6455767143044033874
+      Keyboard Letters and Symbols-export_3: -3065715090861503724
+      Keyboard Letters and Symbols-export_30: 677195099814641922
+      Keyboard Letters and Symbols-export_31: -2779782736957638619
+      Keyboard Letters and Symbols-export_32: -4320001104502650288
+      Keyboard Letters and Symbols-export_33: -4690295498950040795
+      Keyboard Letters and Symbols-export_34: -970798541647861223
+      Keyboard Letters and Symbols-export_35: -6504824935821625458
+      Keyboard Letters and Symbols-export_36: -1237301136845548986
+      Keyboard Letters and Symbols-export_37: 6868140875032054792
+      Keyboard Letters and Symbols-export_38: 7598628546548863245
+      Keyboard Letters and Symbols-export_39: 2008208841471960837
+      Keyboard Letters and Symbols-export_4: -8580673282920678780
+      Keyboard Letters and Symbols-export_40: 3643424206736207136
+      Keyboard Letters and Symbols-export_41: 1614578190330590144
+      Keyboard Letters and Symbols-export_42: 668265964270320173
+      Keyboard Letters and Symbols-export_43: 540942035970208830
+      Keyboard Letters and Symbols-export_44: 2885479547588092270
+      Keyboard Letters and Symbols-export_45: 4651720835297436965
+      Keyboard Letters and Symbols-export_46: -1591988392754782038
+      Keyboard Letters and Symbols-export_47: 7662190234585979814
+      Keyboard Letters and Symbols-export_48: 140768992952413337
+      Keyboard Letters and Symbols-export_49: 5733057110337026701
+      Keyboard Letters and Symbols-export_5: 4013416345599799660
+      Keyboard Letters and Symbols-export_50: -5606782238608315465
+      Keyboard Letters and Symbols-export_51: 2699439263310136831
+      Keyboard Letters and Symbols-export_52: -8302145688382726276
+      Keyboard Letters and Symbols-export_53: -3808697114932872738
+      Keyboard Letters and Symbols-export_54: -4143929616225040449
+      Keyboard Letters and Symbols-export_55: -8475839540495209588
+      Keyboard Letters and Symbols-export_56: -4147943477229284698
+      Keyboard Letters and Symbols-export_57: -9197993920726860017
+      Keyboard Letters and Symbols-export_58: -3475604332683820589
+      Keyboard Letters and Symbols-export_59: -8210355171569808843
+      Keyboard Letters and Symbols-export_6: 6846391763713100177
+      Keyboard Letters and Symbols-export_60: -39454483718513104
+      Keyboard Letters and Symbols-export_61: -746362464033824196
+      Keyboard Letters and Symbols-export_62: 8511014059269687380
+      Keyboard Letters and Symbols-export_63: -6843683823956647655
+      Keyboard Letters and Symbols-export_64: -5404136733377654712
+      Keyboard Letters and Symbols-export_65: -2632209989700123072
+      Keyboard Letters and Symbols-export_66: 4682271659541872724
+      Keyboard Letters and Symbols-export_67: 5155283185126802982
+      Keyboard Letters and Symbols-export_68: 2913354868816136205
+      Keyboard Letters and Symbols-export_69: -1382590096745042533
+      Keyboard Letters and Symbols-export_7: -7488072197802697725
+      Keyboard Letters and Symbols-export_70: 1441035547943238385
+      Keyboard Letters and Symbols-export_71: 9084209794472500540
+      Keyboard Letters and Symbols-export_72: -2728571146248376093
+      Keyboard Letters and Symbols-export_73: -7619719759588377222
+      Keyboard Letters and Symbols-export_74: 8642833166651576324
+      Keyboard Letters and Symbols-export_75: 2348226423338797405
+      Keyboard Letters and Symbols-export_76: 8731130077818470620
+      Keyboard Letters and Symbols-export_77: 3010086343570955152
+      Keyboard Letters and Symbols-export_78: 6632102422974591163
+      Keyboard Letters and Symbols-export_79: 5798828404889661544
+      Keyboard Letters and Symbols-export_8: -2561627729866164812
+      Keyboard Letters and Symbols-export_80: 1722648507046569857
+      Keyboard Letters and Symbols-export_81: -3848594685220239199
+      Keyboard Letters and Symbols-export_82: -5299468912313251452
+      Keyboard Letters and Symbols-export_83: -7697739301138840393
+      Keyboard Letters and Symbols-export_84: -6055230203830862680
+      Keyboard Letters and Symbols-export_85: -8104546296500062279
+      Keyboard Letters and Symbols-export_86: 1633025307657221701
+      Keyboard Letters and Symbols-export_87: -8377833516988176372
+      Keyboard Letters and Symbols-export_88: -6816779059206788380
+      Keyboard Letters and Symbols-export_89: -7733351158354341411
+      Keyboard Letters and Symbols-export_9: 1918345183018515895
+      Keyboard Letters and Symbols-export_90: -2428553972858614466
+      Keyboard Letters and Symbols-export_91: 8345974205991046667
+      Keyboard Letters and Symbols-export_92: 1863969515107102801
+      Keyboard Letters and Symbols-export_93: 4540127790808400809
+      Keyboard Letters and Symbols-export_94: -4034163588539508219
+      Keyboard Letters and Symbols-export_95: 4483833723736692919
+      Keyboard Letters and Symbols-export_96: -2508344331451638175
+      Keyboard Letters and Symbols-export_97: -7108702662267207508
+      Keyboard Letters and Symbols-export_98: 3314845483037162946
+      Keyboard Letters and Symbols-export_99: -6495698284503184661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

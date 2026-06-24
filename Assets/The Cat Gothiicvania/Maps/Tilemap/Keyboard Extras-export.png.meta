@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 19dae55a41f66244caa2ac1b586385c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3388656410924962519
+    second: Keyboard Extras-export_0
+  - first:
+      213: 4698379589481623026
+    second: Keyboard Extras-export_1
+  - first:
+      213: -4374537745730111324
+    second: Keyboard Extras-export_2
+  - first:
+      213: 2117053231656398304
+    second: Keyboard Extras-export_3
+  - first:
+      213: 2760440357458852049
+    second: Keyboard Extras-export_4
+  - first:
+      213: -8278587032811805215
+    second: Keyboard Extras-export_5
+  - first:
+      213: -1984765046681146439
+    second: Keyboard Extras-export_6
+  - first:
+      213: -3338888876724144399
+    second: Keyboard Extras-export_7
+  - first:
+      213: 8241698372222514940
+    second: Keyboard Extras-export_8
+  - first:
+      213: -2183670364187157594
+    second: Keyboard Extras-export_9
+  - first:
+      213: -8264106620523074678
+    second: Keyboard Extras-export_10
+  - first:
+      213: -8070340943990176103
+    second: Keyboard Extras-export_11
+  - first:
+      213: 2033710297830204808
+    second: Keyboard Extras-export_12
+  - first:
+      213: -2651003747086191842
+    second: Keyboard Extras-export_13
+  - first:
+      213: -4879803630777734490
+    second: Keyboard Extras-export_14
+  - first:
+      213: 73846355768346947
+    second: Keyboard Extras-export_15
+  - first:
+      213: 4601852324756923220
+    second: Keyboard Extras-export_16
+  - first:
+      213: 8485293255878209810
+    second: Keyboard Extras-export_17
+  - first:
+      213: -3221224170438065633
+    second: Keyboard Extras-export_18
+  - first:
+      213: -5129067890286545589
+    second: Keyboard Extras-export_19
+  - first:
+      213: -6052226404547188070
+    second: Keyboard Extras-export_20
+  - first:
+      213: 8060517095096184630
+    second: Keyboard Extras-export_21
+  - first:
+      213: 2560993181067649523
+    second: Keyboard Extras-export_22
+  - first:
+      213: 1728519753514159206
+    second: Keyboard Extras-export_23
+  - first:
+      213: 1850935751739228109
+    second: Keyboard Extras-export_24
+  - first:
+      213: -3406547001745821636
+    second: Keyboard Extras-export_25
+  - first:
+      213: 8935517657392191275
+    second: Keyboard Extras-export_26
+  - first:
+      213: 3607632181707389595
+    second: Keyboard Extras-export_27
+  - first:
+      213: -2347693818712960179
+    second: Keyboard Extras-export_28
+  - first:
+      213: 667650347211834719
+    second: Keyboard Extras-export_29
+  - first:
+      213: 1638377080167463395
+    second: Keyboard Extras-export_30
+  - first:
+      213: 7726870284317048617
+    second: Keyboard Extras-export_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Keyboard Extras-export_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1139
+        width: 242
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d258074d0de60f20800000000000000
+      internalID: 3388656410924962519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_1
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1139
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd6ff2f75ff33140800000000000000
+      internalID: 4698379589481623026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_2
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1139
+        width: 282
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8f739f8158a43c0800000000000000
+      internalID: -4374537745730111324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_3
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1139
+        width: 282
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ede87392b8416d10800000000000000
+      internalID: 2117053231656398304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 979
+        width: 282
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8bcf131ed0f4620800000000000000
+      internalID: 2760440357458852049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_5
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 979
+        width: 202
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5e81b94fc8c1d80800000000000000
+      internalID: -8278587032811805215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_6
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 979
+        width: 202
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb65fda4b2b474e0800000000000000
+      internalID: -1984765046681146439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_7
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 979
+        width: 282
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6ba5eb142e9a1d0800000000000000
+      internalID: -3338888876724144399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 819
+        width: 242
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6fc3ec005606270800000000000000
+      internalID: 8241698372222514940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_9
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 819
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab93149f5b02b1e0800000000000000
+      internalID: -2183670364187157594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_10
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 819
+        width: 302
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ba4c150deff4d80800000000000000
+      internalID: -8264106620523074678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_11
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 819
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996cc218ba3600090800000000000000
+      internalID: -8070340943990176103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_12
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 659
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8852936adb0393c10800000000000000
+      internalID: 2033710297830204808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 659
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13b2bc332eb53bd0800000000000000
+      internalID: -2651003747086191842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_14
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 659
+        width: 182
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aae4ddb374774cb0800000000000000
+      internalID: -4879803630777734490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_15
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 659
+        width: 282
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349878b8eda560100800000000000000
+      internalID: 73846355768346947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_16
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 499
+        width: 242
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45321f5ce401ddf30800000000000000
+      internalID: 4601852324756923220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_17
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 499
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21173ab5241d1c570800000000000000
+      internalID: 8485293255878209810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_18
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 499
+        width: 282
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12032b0fa9eb43d0800000000000000
+      internalID: -3221224170438065633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_19
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 499
+        width: 282
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45bb92cde3e1d8b0800000000000000
+      internalID: -5129067890286545589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_20
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 339
+        width: 282
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aa9b0b62c220ca0800000000000000
+      internalID: -6052226404547188070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_21
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 339
+        width: 202
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63feb2f6795bcdf60800000000000000
+      internalID: 8060517095096184630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_22
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 339
+        width: 202
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f12cbdbab97a8320800000000000000
+      internalID: 2560993181067649523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_23
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 339
+        width: 282
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c0577ce8fecf710800000000000000
+      internalID: 1728519753514159206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_24
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 179
+        width: 242
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfbc707248dfa910800000000000000
+      internalID: 1850935751739228109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_25
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 179
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30b442fc8389b0d0800000000000000
+      internalID: -3406547001745821636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_26
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 179
+        width: 302
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27971d87f5510c70800000000000000
+      internalID: 8935517657392191275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_27
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 179
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9abfeeea52e01230800000000000000
+      internalID: 3607632181707389595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_28
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 19
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43db3619e05b6fd0800000000000000
+      internalID: -2347693818712960179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_29
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 19
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f554ab31478f34900800000000000000
+      internalID: 667650347211834719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_30
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 19
+        width: 182
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9f58f164facb610800000000000000
+      internalID: 1638377080167463395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Keyboard Extras-export_31
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 19
+        width: 282
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f3d3ab59b5b3b60800000000000000
+      internalID: 7726870284317048617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Keyboard Extras-export_0: 3388656410924962519
+      Keyboard Extras-export_1: 4698379589481623026
+      Keyboard Extras-export_10: -8264106620523074678
+      Keyboard Extras-export_11: -8070340943990176103
+      Keyboard Extras-export_12: 2033710297830204808
+      Keyboard Extras-export_13: -2651003747086191842
+      Keyboard Extras-export_14: -4879803630777734490
+      Keyboard Extras-export_15: 73846355768346947
+      Keyboard Extras-export_16: 4601852324756923220
+      Keyboard Extras-export_17: 8485293255878209810
+      Keyboard Extras-export_18: -3221224170438065633
+      Keyboard Extras-export_19: -5129067890286545589
+      Keyboard Extras-export_2: -4374537745730111324
+      Keyboard Extras-export_20: -6052226404547188070
+      Keyboard Extras-export_21: 8060517095096184630
+      Keyboard Extras-export_22: 2560993181067649523
+      Keyboard Extras-export_23: 1728519753514159206
+      Keyboard Extras-export_24: 1850935751739228109
+      Keyboard Extras-export_25: -3406547001745821636
+      Keyboard Extras-export_26: 8935517657392191275
+      Keyboard Extras-export_27: 3607632181707389595
+      Keyboard Extras-export_28: -2347693818712960179
+      Keyboard Extras-export_29: 667650347211834719
+      Keyboard Extras-export_3: 2117053231656398304
+      Keyboard Extras-export_30: 1638377080167463395
+      Keyboard Extras-export_31: 7726870284317048617
+      Keyboard Extras-export_4: 2760440357458852049
+      Keyboard Extras-export_5: -8278587032811805215
+      Keyboard Extras-export_6: -1984765046681146439
+      Keyboard Extras-export_7: -3338888876724144399
+      Keyboard Extras-export_8: 8241698372222514940
+      Keyboard Extras-export_9: -2183670364187157594
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

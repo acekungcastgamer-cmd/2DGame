@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 94dcced809cf28147a775a857cc3a51c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8349980586682437485
+    second: fnth_0
+  - first:
+      213: -4571224901356086915
+    second: fnth_1
+  - first:
+      213: -8564455533783025571
+    second: fnth_2
+  - first:
+      213: 1233666175034915239
+    second: fnth_3
+  - first:
+      213: 2124879049104701837
+    second: fnth_4
+  - first:
+      213: 1012960816419544190
+    second: fnth_5
+  - first:
+      213: 1618740702455062996
+    second: fnth_6
+  - first:
+      213: -6284772324145789231
+    second: fnth_7
+  - first:
+      213: -1445084129084185392
+    second: fnth_8
+  - first:
+      213: -4246901359176816399
+    second: fnth_9
+  - first:
+      213: 5803194715736875452
+    second: fnth_10
+  - first:
+      213: 2039848971147112861
+    second: fnth_11
+  - first:
+      213: -8000822967850906687
+    second: fnth_12
+  - first:
+      213: 6010189119472935485
+    second: fnth_13
+  - first:
+      213: -7984448113608038911
+    second: fnth_14
+  - first:
+      213: -3361891812055713922
+    second: fnth_15
+  - first:
+      213: 4871808912270419279
+    second: fnth_16
+  - first:
+      213: -125357314266917610
+    second: fnth_17
+  - first:
+      213: -4572942594197049783
+    second: fnth_18
+  - first:
+      213: 4693982960759536706
+    second: fnth_19
+  - first:
+      213: -7069062744422637783
+    second: fnth_20
+  - first:
+      213: 6670911681915727280
+    second: fnth_21
+  - first:
+      213: 1716518420879564268
+    second: fnth_22
+  - first:
+      213: -2730816540940682085
+    second: fnth_23
+  - first:
+      213: -1945493613909061089
+    second: fnth_24
+  - first:
+      213: -4183175017896137101
+    second: fnth_25
+  - first:
+      213: 9220672065302134579
+    second: fnth_26
+  - first:
+      213: 335258284657725121
+    second: fnth_27
+  - first:
+      213: -3733865173177049176
+    second: fnth_28
+  - first:
+      213: 2169454768921781520
+    second: fnth_29
+  - first:
+      213: 8006163177669779442
+    second: fnth_30
+  - first:
+      213: 6455391289098299546
+    second: fnth_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fnth_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2099
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390b26185e8ee1c80800000000000000
+      internalID: -8349980586682437485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_1
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 2099
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79104eeb2fbf80c0800000000000000
+      internalID: -4571224901356086915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 2099
+        width: 112
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58fb368111f42980800000000000000
+      internalID: -8564455533783025571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_3
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 2099
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9fe5699dcde1110800000000000000
+      internalID: 1233666175034915239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_4
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 2099
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d893e80bc361d7d10800000000000000
+      internalID: 2124879049104701837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_5
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 2099
+        width: 112
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c9312ee72ce0e00800000000000000
+      internalID: 1012960816419544190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_6
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 2099
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1ec49a71ce67610800000000000000
+      internalID: 1618740702455062996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_7
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 2099
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6851d8ed008c8a0800000000000000
+      internalID: -6284772324145789231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_8
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1949
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4e16714a702fbe0800000000000000
+      internalID: -1445084129084185392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_9
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1949
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8642207b9ff05c0800000000000000
+      internalID: -4246901359176816399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_10
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1949
+        width: 82
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1abe9e8d6198050800000000000000
+      internalID: 5803194715736875452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_11
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 1949
+        width: 112
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d917ba8e4dffe4c10800000000000000
+      internalID: 2039848971147112861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_12
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1949
+        width: 112
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbc572a6ed57f090800000000000000
+      internalID: -8000822967850906687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1949
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d322a1b292b786350800000000000000
+      internalID: 6010189119472935485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_14
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1949
+        width: 92
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106eadc7eba813190800000000000000
+      internalID: -7984448113608038911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_15
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1949
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77ff1185392851d0800000000000000
+      internalID: -3361891812055713922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_16
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1779
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45e57dc4642c9340800000000000000
+      internalID: 4871808912270419279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_17
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1779
+        width: 92
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6159f15df24a24ef0800000000000000
+      internalID: -125357314266917610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 799
+        width: 112
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ea1a660f4a980c0800000000000000
+      internalID: -4572942594197049783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_19
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 809
+        width: 112
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cfecd02a0642140800000000000000
+      internalID: 4693982960759536706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_20
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 829
+        width: 152
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f9dbf23e4a5ed90800000000000000
+      internalID: -7069062744422637783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_21
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 829
+        width: 152
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd2798a4d6d39c50800000000000000
+      internalID: 6670911681915727280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_22
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 829
+        width: 332
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd0f6c86c42d710800000000000000
+      internalID: 1716518420879564268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_23
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 599
+        width: 572
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c387213d03a1ad0800000000000000
+      internalID: -2730816540940682085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_24
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 599
+        width: 502
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12d826add73005e0800000000000000
+      internalID: -1945493613909061089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 389
+        width: 302
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e23011c7062f5c0800000000000000
+      internalID: -4183175017896137101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_26
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 389
+        width: 592
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f73b2e36866ff70800000000000000
+      internalID: 9220672065302134579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_27
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 159
+        width: 602
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cec70532a317a400800000000000000
+      internalID: 335258284657725121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_28
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 189
+        width: 322
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af54996865ae2cc0800000000000000
+      internalID: -3733865173177049176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_29
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 9
+        width: 242
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0152cd93e937b1e10800000000000000
+      internalID: 2169454768921781520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_30
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 9
+        width: 342
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffd1daddfa9b1f60800000000000000
+      internalID: 8006163177669779442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fnth_31
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 9
+        width: 462
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98ead0ec28269950800000000000000
+      internalID: 6455391289098299546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e483d608935cbb1419e8bfec673f5e50
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fnth_0: -8349980586682437485
+      fnth_1: -4571224901356086915
+      fnth_10: 5803194715736875452
+      fnth_11: 2039848971147112861
+      fnth_12: -8000822967850906687
+      fnth_13: 6010189119472935485
+      fnth_14: -7984448113608038911
+      fnth_15: -3361891812055713922
+      fnth_16: 4871808912270419279
+      fnth_17: -125357314266917610
+      fnth_18: -4572942594197049783
+      fnth_19: 4693982960759536706
+      fnth_2: -8564455533783025571
+      fnth_20: -7069062744422637783
+      fnth_21: 6670911681915727280
+      fnth_22: 1716518420879564268
+      fnth_23: -2730816540940682085
+      fnth_24: -1945493613909061089
+      fnth_25: -4183175017896137101
+      fnth_26: 9220672065302134579
+      fnth_27: 335258284657725121
+      fnth_28: -3733865173177049176
+      fnth_29: 2169454768921781520
+      fnth_3: 1233666175034915239
+      fnth_30: 8006163177669779442
+      fnth_31: 6455391289098299546
+      fnth_4: 2124879049104701837
+      fnth_5: 1012960816419544190
+      fnth_6: 1618740702455062996
+      fnth_7: -6284772324145789231
+      fnth_8: -1445084129084185392
+      fnth_9: -4246901359176816399
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

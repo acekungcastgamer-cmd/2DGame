@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab911e60354a414bb51a8bf6f67def4, type: 3}
+  m_Name: Fried_chicken
+  m_EditorClassIdentifier: Assembly-CSharp::ConsumableItem
+  itemName: Fried_chicken
+  icon: {fileID: 4088144695865659119, guid: 3137f36018dc25148ae4317c0173e46f, type: 3}
+  description: Item description
+  itemType: 0
+  isStackable: 1
+  maxStackSize: 99
+  healthRestore: 0
+  speedBoost: 5
+  boostDuration: 30
